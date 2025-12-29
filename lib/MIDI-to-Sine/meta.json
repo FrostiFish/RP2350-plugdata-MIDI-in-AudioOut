@@ -1,0 +1,6 @@
+{
+  "daisy": {
+    "board": "pod",
+    "usb_midi": "True"
+  }
+}

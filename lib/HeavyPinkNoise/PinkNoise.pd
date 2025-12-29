@@ -1,0 +1,7 @@
+#N canvas 827 239 734 565 12;
+#X obj 159 295 dac~;
+#X obj 159 160 hv.pinknoise~;
+#X obj 159 248 *~ 0.5;
+#X connect 1 0 2 0;
+#X connect 2 0 0 0;
+#X connect 2 0 0 1;
